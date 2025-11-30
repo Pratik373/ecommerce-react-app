@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "name": "Laptop",
+      "price": 999,
+      "category": "Fashion",
+      "description": "Powerful laptop for work and gaming",
+      "id": 1
+    },
+    {
+      "name": "Earphones",
+      "price": 100,
+      "category": "Electronics",
+      "description": "Sony",
+      "id": 6
+    }
+  ]
+}
